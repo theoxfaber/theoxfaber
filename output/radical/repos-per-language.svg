@@ -2,24 +2,24 @@
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#141321" stroke="#141321" stroke-opacity="1.00"/>
   <text x="20" y="30" font-size="15" font-weight="600" fill="#fe428e">Repos Per Language</text>
   <rect x="20" y="47" width="10" height="10" fill="#dea584" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="55" font-size="11" fill="#a9fef7">Rust 59.38%</text>
+  <text x="36" y="55" font-size="11" fill="#a9fef7">Rust 57.58%</text>
   <rect x="20" y="67" width="10" height="10" fill="#3572A5" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="75" font-size="11" fill="#a9fef7">Python 15.62%</text>
+  <text x="36" y="75" font-size="11" fill="#a9fef7">Python 15.15%</text>
   <rect x="20" y="87" width="10" height="10" fill="#3178c6" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="95" font-size="11" fill="#a9fef7">TypeScript 9.38%</text>
+  <text x="36" y="95" font-size="11" fill="#a9fef7">TypeScript 9.09%</text>
   <rect x="20" y="107" width="10" height="10" fill="#e34c26" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#a9fef7">HTML 6.25%</text>
+  <text x="36" y="115" font-size="11" fill="#a9fef7">HTML 6.06%</text>
   <rect x="20" y="127" width="10" height="10" fill="#f1e05a" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="135" font-size="11" fill="#a9fef7">JavaScript 3.12%</text>
+  <text x="36" y="135" font-size="11" fill="#a9fef7">JavaScript 6.06%</text>
   <rect x="20" y="147" width="10" height="10" fill="#427819" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="155" font-size="11" fill="#a9fef7">Makefile 3.12%</text>
+  <text x="36" y="155" font-size="11" fill="#a9fef7">Makefile 3.03%</text>
   <rect x="20" y="167" width="10" height="10" fill="#4F5D95" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="175" font-size="11" fill="#a9fef7">PHP 3.12%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 1 1 219.44,155.73 L233.33,134.94 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#dea584" stroke="#141321" stroke-width="1.5"/>
-  <path d="M219.44,155.73 A55.00,55.00 0 0 1 195.00,110.00 L220.00,110.00 A30.00,30.00 0 0 0 233.33,134.94 Z" fill="#3572A5" stroke="#141321" stroke-width="1.5"/>
-  <path d="M195.00,110.00 A55.00,55.00 0 0 1 204.27,79.44 L225.06,93.33 A30.00,30.00 0 0 0 220.00,110.00 Z" fill="#3178c6" stroke="#141321" stroke-width="1.5"/>
-  <path d="M204.27,79.44 A55.00,55.00 0 0 1 219.44,64.27 L233.33,85.06 A30.00,30.00 0 0 0 225.06,93.33 Z" fill="#e34c26" stroke="#141321" stroke-width="1.5"/>
-  <path d="M219.44,64.27 A55.00,55.00 0 0 1 228.95,59.19 L238.52,82.28 A30.00,30.00 0 0 0 233.33,85.06 Z" fill="#f1e05a" stroke="#141321" stroke-width="1.5"/>
-  <path d="M228.95,59.19 A55.00,55.00 0 0 1 239.27,56.06 L244.15,80.58 A30.00,30.00 0 0 0 238.52,82.28 Z" fill="#427819" stroke="#141321" stroke-width="1.5"/>
-  <path d="M239.27,56.06 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 244.15,80.58 Z" fill="#4F5D95" stroke="#141321" stroke-width="1.5"/>
+  <text x="36" y="175" font-size="11" fill="#a9fef7">PHP 3.03%</text>
+  <path d="M250.00,55.00 A55.00,55.00 0 1 1 224.80,158.89 L236.25,136.67 A30.00,30.00 0 1 0 250.00,80.00 Z" fill="#dea584" stroke="#141321" stroke-width="1.5"/>
+  <path d="M224.80,158.89 A55.00,55.00 0 0 1 195.56,117.83 L220.31,114.27 A30.00,30.00 0 0 0 236.25,136.67 Z" fill="#3572A5" stroke="#141321" stroke-width="1.5"/>
+  <path d="M195.56,117.83 A55.00,55.00 0 0 1 199.97,87.15 L222.71,97.54 A30.00,30.00 0 0 0 220.31,114.27 Z" fill="#3178c6" stroke="#141321" stroke-width="1.5"/>
+  <path d="M199.97,87.15 A55.00,55.00 0 0 1 212.05,70.19 L229.30,88.29 A30.00,30.00 0 0 0 222.71,97.54 Z" fill="#e34c26" stroke="#141321" stroke-width="1.5"/>
+  <path d="M212.05,70.19 A55.00,55.00 0 0 1 229.56,58.94 L238.85,82.15 A30.00,30.00 0 0 0 229.30,88.29 Z" fill="#f1e05a" stroke="#141321" stroke-width="1.5"/>
+  <path d="M229.56,58.94 A55.00,55.00 0 0 1 239.59,55.99 L244.32,80.54 A30.00,30.00 0 0 0 238.85,82.15 Z" fill="#427819" stroke="#141321" stroke-width="1.5"/>
+  <path d="M239.59,55.99 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 244.32,80.54 Z" fill="#4F5D95" stroke="#141321" stroke-width="1.5"/>
 </svg>
