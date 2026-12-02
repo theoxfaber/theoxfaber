@@ -1,25 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#141321" stroke="#141321" stroke-opacity="1.00"/>
-  <text x="20" y="30" font-size="15" font-weight="600" fill="#fe428e">Most Commit Language (last year)</text>
+  <text x="20" y="30" font-size="14" font-weight="600" fill="#fe428e">Top Languages by Commits (last year)</text>
   <rect x="20" y="47" width="10" height="10" fill="#dea584" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="55" font-size="11" fill="#a9fef7">Rust 41.97%</text>
+  <text x="36" y="55" font-size="11" fill="#a9fef7">Rust 42%</text>
   <rect x="20" y="67" width="10" height="10" fill="#e34c26" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="75" font-size="11" fill="#a9fef7">HTML 33.40%</text>
+  <text x="36" y="75" font-size="11" fill="#a9fef7">HTML 33%</text>
   <rect x="20" y="87" width="10" height="10" fill="#3572A5" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="95" font-size="11" fill="#a9fef7">Python 11.70%</text>
+  <text x="36" y="95" font-size="11" fill="#a9fef7">Python 12%</text>
   <rect x="20" y="107" width="10" height="10" fill="#3178c6" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="115" font-size="11" fill="#a9fef7">TypeScript 8.27%</text>
+  <text x="36" y="115" font-size="11" fill="#a9fef7">TypeScript 8%</text>
   <rect x="20" y="127" width="10" height="10" fill="#f1e05a" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="135" font-size="11" fill="#a9fef7">JavaScript 1.72%</text>
+  <text x="36" y="135" font-size="11" fill="#a9fef7">JavaScript 2%</text>
   <rect x="20" y="147" width="10" height="10" fill="#663399" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="155" font-size="11" fill="#a9fef7">CSS 1.21%</text>
+  <text x="36" y="155" font-size="11" fill="#a9fef7">CSS 1%</text>
   <rect x="20" y="167" width="10" height="10" fill="#ae81ff" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="175" font-size="11" fill="#a9fef7">Other 1.72%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 0 1 276.57,158.15 L264.49,136.27 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#dea584" stroke="#141321" stroke-width="1.5"/>
-  <path d="M276.57,158.15 A55.00,55.00 0 0 1 195.02,108.69 L220.01,109.29 A30.00,30.00 0 0 0 264.49,136.27 Z" fill="#e34c26" stroke="#141321" stroke-width="1.5"/>
-  <path d="M195.02,108.69 A55.00,55.00 0 0 1 210.10,72.14 L228.24,89.35 A30.00,30.00 0 0 0 220.01,109.29 Z" fill="#3572A5" stroke="#141321" stroke-width="1.5"/>
+  <text x="36" y="175" font-size="11" fill="#a9fef7">Other 2%</text>
+  <path d="M250.00,55.00 A55.00,55.00 0 0 1 276.57,158.16 L264.49,136.27 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#dea584" stroke="#141321" stroke-width="1.5"/>
+  <path d="M276.57,158.16 A55.00,55.00 0 0 1 195.02,108.69 L220.01,109.28 A30.00,30.00 0 0 0 264.49,136.27 Z" fill="#e34c26" stroke="#141321" stroke-width="1.5"/>
+  <path d="M195.02,108.69 A55.00,55.00 0 0 1 210.10,72.14 L228.24,89.35 A30.00,30.00 0 0 0 220.01,109.28 Z" fill="#3572A5" stroke="#141321" stroke-width="1.5"/>
   <path d="M210.10,72.14 A55.00,55.00 0 0 1 234.16,57.33 L241.36,81.27 A30.00,30.00 0 0 0 228.24,89.35 Z" fill="#3178c6" stroke="#141321" stroke-width="1.5"/>
   <path d="M234.16,57.33 A55.00,55.00 0 0 1 239.93,55.93 L244.51,80.51 A30.00,30.00 0 0 0 241.36,81.27 Z" fill="#f1e05a" stroke="#141321" stroke-width="1.5"/>
-  <path d="M239.93,55.93 A55.00,55.00 0 0 1 244.05,55.32 L246.76,80.18 A30.00,30.00 0 0 0 244.51,80.51 Z" fill="#663399" stroke="#141321" stroke-width="1.5"/>
-  <path d="M244.05,55.32 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 246.76,80.18 Z" fill="#ae81ff" stroke="#141321" stroke-width="1.5"/>
+  <path d="M239.93,55.93 A55.00,55.00 0 0 1 244.06,55.32 L246.76,80.18 A30.00,30.00 0 0 0 244.51,80.51 Z" fill="#663399" stroke="#141321" stroke-width="1.5"/>
+  <path d="M244.06,55.32 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 246.76,80.18 Z" fill="#ae81ff" stroke="#141321" stroke-width="1.5"/>
 </svg>

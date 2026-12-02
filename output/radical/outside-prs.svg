@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="200" viewBox="0 0 340 200" font-family="'Segoe UI', Ubuntu, Sans-Serif">
+  <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#141321" stroke="#141321" stroke-opacity="1.00"/>
+  <text x="20" y="30" font-size="15" font-weight="600" fill="#fe428e">Outside PRs (last year)</text>
+  <text x="110" y="64" font-size="24" font-weight="700" fill="#ae81ff" text-anchor="middle">7</text>
+  <text x="110" y="80" font-size="10" fill="#f8d847" text-anchor="middle">Merged</text>
+  <text x="230" y="64" font-size="24" font-weight="700" fill="#ae81ff" text-anchor="middle">54%</text>
+  <text x="230" y="80" font-size="10" fill="#f8d847" text-anchor="middle">Merge rate</text>
+  <text x="170" y="100" font-size="10" fill="#f8d847" text-anchor="middle">17 opened · 6 closed · 4 open · merged in 6 repos</text>
+  <text x="20" y="122" font-size="12" fill="#a9fef7">gfx-rs/wgpu</text>
+  <rect x="196" y="114" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
+  <rect x="196" y="114" width="66.00" height="10" rx="3" fill="#ae81ff"/>
+  <text x="334" y="122" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">2</text>
+  <text x="20" y="142" font-size="12" fill="#a9fef7">DenverCoder1/readme-t…</text>
+  <rect x="196" y="134" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
+  <rect x="196" y="134" width="33.00" height="10" rx="3" fill="#ae81ff"/>
+  <text x="334" y="142" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">1</text>
+  <text x="20" y="162" font-size="12" fill="#a9fef7">amrav69/agentic-quant…</text>
+  <rect x="196" y="154" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
+  <rect x="196" y="154" width="33.00" height="10" rx="3" fill="#ae81ff"/>
+  <text x="334" y="162" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">1</text>
+  <text x="20" y="182" font-size="12" fill="#a9fef7">rust-lang/rust-clippy</text>
+  <rect x="196" y="174" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
+  <rect x="196" y="174" width="33.00" height="10" rx="3" fill="#ae81ff"/>
+  <text x="334" y="182" font-size="12" font-weight="600" fill="#ae81ff" text-anchor="end">1</text>
+</svg>
