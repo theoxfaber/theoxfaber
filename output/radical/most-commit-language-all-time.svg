@@ -2,9 +2,9 @@
   <rect x="0.5" y="0.5" width="339" height="199" rx="6" fill="#141321" stroke="#141321" stroke-opacity="1.00"/>
   <text x="20" y="30" font-size="15" font-weight="600" fill="#fe428e">Top Languages by Commits (all time)</text>
   <rect x="20" y="47" width="10" height="10" fill="#dea584" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="55" font-size="11" fill="#a9fef7">Rust 42%</text>
+  <text x="36" y="55" font-size="11" fill="#a9fef7">Rust 41%</text>
   <rect x="20" y="67" width="10" height="10" fill="#e34c26" stroke="#141321" stroke-width="1"/>
-  <text x="36" y="75" font-size="11" fill="#a9fef7">HTML 34%</text>
+  <text x="36" y="75" font-size="11" fill="#a9fef7">HTML 35%</text>
   <rect x="20" y="87" width="10" height="10" fill="#3572A5" stroke="#141321" stroke-width="1"/>
   <text x="36" y="95" font-size="11" fill="#a9fef7">Python 11%</text>
   <rect x="20" y="107" width="10" height="10" fill="#3178c6" stroke="#141321" stroke-width="1"/>
@@ -15,11 +15,11 @@
   <text x="36" y="155" font-size="11" fill="#a9fef7">CSS 1%</text>
   <rect x="20" y="167" width="10" height="10" fill="#ae81ff" stroke="#141321" stroke-width="1"/>
   <text x="36" y="175" font-size="11" fill="#a9fef7">Other 2%</text>
-  <path d="M250.00,55.00 A55.00,55.00 0 0 1 276.95,157.95 L264.70,136.15 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#dea584" stroke="#141321" stroke-width="1.5"/>
-  <path d="M276.95,157.95 A55.00,55.00 0 0 1 195.09,106.94 L220.05,108.33 A30.00,30.00 0 0 0 264.70,136.15 Z" fill="#e34c26" stroke="#141321" stroke-width="1.5"/>
-  <path d="M195.09,106.94 A55.00,55.00 0 0 1 210.75,71.48 L228.59,88.99 A30.00,30.00 0 0 0 220.05,108.33 Z" fill="#3572A5" stroke="#141321" stroke-width="1.5"/>
-  <path d="M210.75,71.48 A55.00,55.00 0 0 1 234.49,57.23 L241.54,81.22 A30.00,30.00 0 0 0 228.59,88.99 Z" fill="#3178c6" stroke="#141321" stroke-width="1.5"/>
-  <path d="M234.49,57.23 A55.00,55.00 0 0 1 240.15,55.89 L244.63,80.48 A30.00,30.00 0 0 0 241.54,81.22 Z" fill="#f1e05a" stroke="#141321" stroke-width="1.5"/>
-  <path d="M240.15,55.89 A55.00,55.00 0 0 1 244.20,55.31 L246.83,80.17 A30.00,30.00 0 0 0 244.63,80.48 Z" fill="#663399" stroke="#141321" stroke-width="1.5"/>
-  <path d="M244.20,55.31 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 246.83,80.17 Z" fill="#ae81ff" stroke="#141321" stroke-width="1.5"/>
+  <path d="M250.00,55.00 A55.00,55.00 0 0 1 278.81,156.85 L265.72,135.55 A30.00,30.00 0 0 0 250.00,80.00 Z" fill="#dea584" stroke="#141321" stroke-width="1.5"/>
+  <path d="M278.81,156.85 A55.00,55.00 0 0 1 195.17,105.69 L220.09,107.65 A30.00,30.00 0 0 0 265.72,135.55 Z" fill="#e34c26" stroke="#141321" stroke-width="1.5"/>
+  <path d="M195.17,105.69 A55.00,55.00 0 0 1 211.21,71.01 L228.84,88.73 A30.00,30.00 0 0 0 220.09,107.65 Z" fill="#3572A5" stroke="#141321" stroke-width="1.5"/>
+  <path d="M211.21,71.01 A55.00,55.00 0 0 1 234.71,57.17 L241.66,81.18 A30.00,30.00 0 0 0 228.84,88.73 Z" fill="#3178c6" stroke="#141321" stroke-width="1.5"/>
+  <path d="M234.71,57.17 A55.00,55.00 0 0 1 240.30,55.86 L244.71,80.47 A30.00,30.00 0 0 0 241.66,81.18 Z" fill="#f1e05a" stroke="#141321" stroke-width="1.5"/>
+  <path d="M240.30,55.86 A55.00,55.00 0 0 1 244.28,55.30 L246.88,80.16 A30.00,30.00 0 0 0 244.71,80.47 Z" fill="#663399" stroke="#141321" stroke-width="1.5"/>
+  <path d="M244.28,55.30 A55.00,55.00 0 0 1 250.00,55.00 L250.00,80.00 A30.00,30.00 0 0 0 246.88,80.16 Z" fill="#ae81ff" stroke="#141321" stroke-width="1.5"/>
 </svg>
