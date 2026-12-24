@@ -5,7 +5,7 @@
   <text x="110" y="80" font-size="10" fill="#f8d847" text-anchor="middle">Merged</text>
   <text x="230" y="64" font-size="24" font-weight="700" fill="#ae81ff" text-anchor="middle">54%</text>
   <text x="230" y="80" font-size="10" fill="#f8d847" text-anchor="middle">Merge rate</text>
-  <text x="170" y="100" font-size="10" fill="#f8d847" text-anchor="middle">17 opened · 6 closed · 4 open · merged in 6 repos</text>
+  <text x="170" y="100" font-size="10" fill="#f8d847" text-anchor="middle">18 opened · 6 closed · 5 open · merged in 6 repos</text>
   <text x="20" y="122" font-size="12" fill="#a9fef7">gfx-rs/wgpu</text>
   <rect x="196" y="114" width="66" height="10" rx="3" fill="#ae81ff" fill-opacity="0.15"/>
   <rect x="196" y="114" width="66.00" height="10" rx="3" fill="#ae81ff"/>
