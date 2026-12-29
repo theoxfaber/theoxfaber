@@ -47,8 +47,8 @@
   <circle cx="246" cy="65" r="1" fill="#f8d847" fill-opacity="0.35"/>
   <circle cx="258" cy="65" r="3.60" fill="#ae81ff"><title>Mon 18:00 — 12</title></circle>
   <circle cx="270" cy="65" r="1.80" fill="#ae81ff"><title>Mon 19:00 — 3</title></circle>
-  <circle cx="282" cy="65" r="3.45" fill="#ae81ff"><title>Mon 20:00 — 11</title></circle>
-  <circle cx="294" cy="65" r="3.75" fill="#ae81ff"><title>Mon 21:00 — 13</title></circle>
+  <circle cx="282" cy="65" r="3.60" fill="#ae81ff"><title>Mon 20:00 — 12</title></circle>
+  <circle cx="294" cy="65" r="4.03" fill="#ae81ff"><title>Mon 21:00 — 15</title></circle>
   <circle cx="306" cy="65" r="3.60" fill="#ae81ff"><title>Mon 22:00 — 12</title></circle>
   <circle cx="318" cy="65" r="1.80" fill="#ae81ff"><title>Mon 23:00 — 3</title></circle>
   <text x="34" y="86" font-size="10" fill="#f8d847" text-anchor="end">Tue</text>
